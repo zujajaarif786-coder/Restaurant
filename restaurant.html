@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant Order System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="restaurant.css"/>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">🍽️</div>
+      <h1>Quick Bites</h1>
+      <p>Fast food, great prices!</p>
+    </div>
+
+    <!-- Order Form -->
+    <div class="card" id="order-card">
+      <h2>Place Your Order</h2>
+
+      <!-- Step 1: Choose Food -->
+      <div class="form-group">
+        <label for="food-select">Select Food Item:</label>
+        <select id="food-select">
+          <option value="">-- Choose an item --</option>
+          <option value="Burger">🍔 Burger — Rs 550</option>
+          <option value="Pizza">🍕 Pizza — Rs 1500</option>
+          <option value="Sandwich">🥪 Sandwich — Rs 350</option>
+          <option value="Fries">🍟 Fries — Rs 150</option>
+          <option value="Drink">🥤 Drink — Rs 100</option>
+        </select>
+      </div>
+
+      <!-- Step 2: Quantity -->
+      <div class="form-group">
+        <label for="quantity">Enter Quantity:</label>
+        <div class="qty-row">
+          <button class="qty-btn" onclick="changeQty(-1)">−</button>
+          <input type="number" id="quantity" value="1" min="1" max="99"/>
+          <button class="qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+      </div>
+
+      <!-- Error Message -->
+      <p class="error" id="error-msg"></p>
+
+      <!-- Order Button -->
+      <button class="btn-order" onclick="placeOrder()">Place Order</button>
+    </div>
+
+    <!-- Receipt Card (hidden at start) -->
+    <div class="card receipt hidden" id="receipt-card">
+      <div class="receipt-top">
+        <span>🧾</span>
+        <h2>Receipt</h2>
+      </div>
+      <div class="divider">- - - - - - - - - - - - - - - -</div>
+
+      <div class="receipt-row">
+        <span>Ordered Item:</span>
+        <span id="r-item"></span>
+      </div>
+      <div class="receipt-row">
+        <span>Quantity:</span>
+        <span id="r-qty"></span>
+      </div>
+      <div class="receipt-row">
+        <span>Price per item:</span>
+        <span id="r-price"></span>
+      </div>
+      <div class="receipt-row">
+        <span>Total Bill:</span>
+        <span id="r-total"></span>
+      </div>
+      <div class="receipt-row discount-row">
+        <span>Discount:</span>
+        <span id="r-discount"></span>
+      </div>
+      <div class="receipt-row discount-row">
+        <span>Discount Amount:</span>
+        <span id="r-discount-amount"></span>
+      </div>
+
+      <div class="divider">= = = = = = = = = = = = = = = =</div>
+
+      <div class="receipt-row final-row">
+        <span>Final Bill:</span>
+        <span id="r-final"></span>
+      </div>
+
+      <div class="discount-badge" id="discount-badge"></div>
+
+      <button class="btn-order" style="margin-top:24px" onclick="resetOrder()">🔄 New Order</button>
+    </div>
+
+    <!-- Menu Reference -->
+    <div class="menu-card">
+      <h3>📋 Our Menu</h3>
+      <table>
+        <tr><th>Item</th><th>Price</th></tr>
+        <tr><td>🍔 Burger</td><td>Rs 550</td></tr>
+        <tr><td>🍕 Pizza</td><td>Rs 1500</td></tr>
+        <tr><td>🥪 Sandwich</td><td>Rs 350</td></tr>
+        <tr><td>🍟 Fries</td><td>Rs 150</td></tr>
+        <tr><td>🥤 Drink</td><td>Rs 100</td></tr>
+      </table>
+      <div class="offer-box">
+        <p>🎉 <strong>Order above Rs 1000</strong> → 10% discount</p>
+        <p>🙂 <strong>Order Rs 500–1000</strong> → 5% discount</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="restaurant.js"></script>
+</body>
+</html>
