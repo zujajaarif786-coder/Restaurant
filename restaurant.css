@@ -1,0 +1,321 @@
+/* ==============================
+   restaurant.css — Simple & Clean
+============================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fff8f0;
+  font-family: 'Nunito', sans-serif;
+  min-height: 100vh;
+  padding: 30px 16px;
+}
+
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ---- HEADER ---- */
+.header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.logo {
+  font-size: 60px;
+  margin-bottom: 8px;
+}
+
+.header h1 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 36px;
+  color: #e05c00;
+  letter-spacing: 1px;
+}
+
+.header p {
+  font-size: 15px;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* ---- CARD ---- */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 22px;
+}
+
+/* ---- FORM ---- */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  color: #333;
+  background: #fafafa;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+.form-group select:focus {
+  outline: none;
+  border-color: #e05c00;
+}
+
+/* Quantity row */
+.qty-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qty-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #e05c00;
+  background: white;
+  color: #e05c00;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  line-height: 1;
+}
+
+.qty-btn:hover {
+  background: #e05c00;
+  color: white;
+}
+
+.form-group input[type="number"] {
+  width: 80px;
+  text-align: center;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.form-group input[type="number"]:focus {
+  outline: none;
+  border-color: #e05c00;
+}
+
+/* Hide arrows on number input */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; }
+
+/* ---- ERROR ---- */
+.error {
+  color: #e05c00;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  min-height: 18px;
+}
+
+/* ---- BUTTON ---- */
+.btn-order {
+  width: 100%;
+  padding: 14px;
+  background: #e05c00;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Fredoka One', cursive;
+  font-size: 18px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 14px rgba(224, 92, 0, 0.3);
+}
+
+.btn-order:hover {
+  background: #c04e00;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(224, 92, 0, 0.4);
+}
+
+.btn-order:active {
+  transform: translateY(0);
+}
+
+/* ---- RECEIPT ---- */
+.receipt-top {
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.receipt-top span {
+  font-size: 40px;
+}
+
+.receipt-top h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 26px;
+  color: #333;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.divider {
+  text-align: center;
+  color: #ccc;
+  font-size: 13px;
+  margin: 14px 0;
+  letter-spacing: 1px;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 15px;
+  color: #444;
+  border-bottom: 1px dashed #f0e8e0;
+}
+
+.receipt-row span:last-child {
+  font-weight: 700;
+  color: #333;
+}
+
+.discount-row span:last-child {
+  color: #2a9d44;
+}
+
+.final-row {
+  font-size: 18px;
+  font-weight: 700;
+  color: #e05c00 !important;
+  border-bottom: none;
+  padding-top: 14px;
+}
+
+.final-row span {
+  color: #e05c00 !important;
+  font-family: 'Fredoka One', cursive;
+  font-size: 20px;
+}
+
+.discount-badge {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #2a9d44;
+  background: #edfff3;
+  border-radius: 8px;
+  padding: 8px;
+  display: none;
+}
+
+/* ---- MENU TABLE ---- */
+.menu-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  margin-bottom: 30px;
+}
+
+.menu-card h3 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 14px;
+}
+
+.menu-card table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.menu-card th {
+  text-align: left;
+  padding: 8px 10px;
+  background: #fff0e6;
+  color: #e05c00;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.menu-card th:last-child,
+.menu-card td:last-child {
+  text-align: right;
+}
+
+.menu-card td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #f5f5f5;
+  color: #444;
+  font-weight: 600;
+}
+
+.offer-box {
+  margin-top: 16px;
+  background: #fff8e6;
+  border-left: 3px solid #e05c00;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 2;
+  color: #555;
+}
+
+/* ---- HIDDEN ---- */
+.hidden {
+  display: none;
+}
+
+/* ---- ANIMATION ---- */
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.receipt {
+  animation: slideIn 0.4s ease;
+}
